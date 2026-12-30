@@ -1,7 +1,7 @@
 # Prediction-of-toxicity-of-comments-using-Machine-Learning
 # Toxic Tweet Detection Using Machine Learning
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on detecting toxic and non-toxic tweets using Machine Learning techniques. It analyzes the text content of tweets and classifies them into two categories:
 
@@ -10,7 +10,7 @@ This project focuses on detecting toxic and non-toxic tweets using Machine Learn
 
 The project uses Natural Language Processing (NLP) techniques to clean and process tweet data and applies the Multinomial Naive Bayes algorithm for classification.
 
-## 🎯 Objectives
+##  Objectives
 
 - To identify toxic content in social media tweets.
 - To preprocess and clean text data.
@@ -18,7 +18,7 @@ The project uses Natural Language Processing (NLP) techniques to clean and proce
 - To train a Machine Learning classification model.
 - To predict whether a given tweet is toxic or non-toxic.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Jupyter Notebook
@@ -28,7 +28,7 @@ The project uses Natural Language Processing (NLP) techniques to clean and proce
 - NLTK
 - Scikit-learn
 
-## 📂 Dataset Description
+##  Dataset Description
 
 The project uses a balanced tweet dataset named `FinalBalancedDataset.csv`.
 
@@ -38,7 +38,7 @@ The project uses a balanced tweet dataset named `FinalBalancedDataset.csv`.
 - Target column: Toxicity
 - Classification: Binary classification (Toxic / Non-Toxic)
 
-## ⚙️ Project Workflow
+##  Project Workflow
 
 1. **Data Collection:** Load the tweet dataset using Pandas.
 2. **Data Preprocessing:** Clean the tweets by removing unwanted characters and applying tokenization and lemmatization.
@@ -48,20 +48,20 @@ The project uses a balanced tweet dataset named `FinalBalancedDataset.csv`.
 6. **Model Evaluation:** Evaluate the model using the ROC curve and ROC-AUC score.
 7. **Prediction:** Test the model with new tweet text.
 
-## 🤖 Machine Learning Algorithm
+##  Machine Learning Algorithm
 
 **Multinomial Naive Bayes**
 
 Multinomial Naive Bayes is a classification algorithm commonly used for text classification tasks. It predicts whether a tweet belongs to the toxic or non-toxic category based on its extracted text features.
 
-## 📊 Model Evaluation
+##  Model Evaluation
 
 The model uses the following evaluation technique:
 
 - ROC Curve
 - ROC-AUC Score
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 1. Clone this repository:
 
@@ -79,7 +79,7 @@ The model uses the following evaluation technique:
 
 5. Run the notebook cells step by step.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Improve model accuracy using advanced Machine Learning algorithms.
 - Implement a user-friendly web application.
